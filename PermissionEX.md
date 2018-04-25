@@ -15,7 +15,7 @@ Pex group <grupo> prefix <TAG>
 - Este comando será utilizado para criar a TAG de cada grupo!
 Ex: pex group membro prefix &f[&9MEMBRO&f]
 Você pode usar as cores do minecraft para deixar sua tag mais bonita!
-*** CORES MINECRAFT:** [Clique aqui](http://zipansion.com/48tR)
+**CORES MINECRAFT:** [Clique aqui](http://zipansion.com/48tR)
 
 ============================
 
